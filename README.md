@@ -1,30 +1,25 @@
----
+# 🏓 Classic Python Pong Game
 
-### File: `PONG_README.md`
-
-```markdown
-# 🏓 Python Pong Game
-
-A classic two-player arcade Pong game featuring paddle physics, speed handling, and dynamic score tracking.
+A clean, object-oriented implementation of two-player Pong built using Python's standard `turtle` graphics engine.
 
 ---
 
-## 🛠️ Concepts Demonstrated
+## 🛠️ Concepts Used
 
-* **Object-Oriented Programming (OOP):** Custom `Paddle` and `Ball` classes inheriting from `turtle.Turtle` for clean state encapsulation.
-* **Functions & Class Methods:** Dedicated class methods (`move()`, `bounce_x()`, `bounce_y()`, `reset()`) to handle velocity and position.
-* **Collision Detection:** Bounding-box axis checks calculating dynamic contact between the ball and paddles.
-* **Events:** Multi-key bindings enabling simultaneous two-player keyboard control.
+* **Object-Oriented Programming (OOP):** Custom `Paddle` and `Ball` classes inheriting from `turtle.Turtle`.
+* **Collision Logic:** Dynamic coordinate calculations for paddle hits and boundary rebounds.
+* **Event Handling:** Asynchronous keyboard event binding for fluid dual-player inputs.
+* **Game Loop:** Real-time state updates using standard frame updates.
 
 ---
 
 ## 🎮 How to Play
 
-* Player A controls the left paddle; Player B controls the right paddle.
-* Deflect the ball past your opponent's paddle to score a point.
-* The game keeps track of the score at the top of the screen continuously.
+* Deflect the ball using your paddle to prevent it from reaching your boundary.
+* Each successful pass beyond your opponent's paddle grants 1 point.
 
 ### Controls
+
 | Player | Move Up | Move Down |
 | :--- | :--- | :--- |
 | **Player A** (Left) | `W` | `S` |
@@ -32,9 +27,9 @@ A classic two-player arcade Pong game featuring paddle physics, speed handling, 
 
 ---
 
-## 🚀 Running the Game
+## 🚀 Execution
 
-No external dependencies or `pip install` commands are needed.
+Run directly using Python 3 without external libraries:
 
 ```bash
 python pong.py
